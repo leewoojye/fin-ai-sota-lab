@@ -9,7 +9,7 @@ description = "Leakage-safe walk-forward backtesting core + runnable adapters fo
 readme = "README.md"
 requires-python = ">=3.10"
 license = { file = "LICENSE" }
-authors = [{ name = "WOOJYE", email = "learnin9deeplearning@gmail.com" }]
+authors = [{ name = "WOOJYE", email = "wlwoojye8982@gmail.com" }]
 keywords = [
   "quantitative-finance",
   "stock-prediction",

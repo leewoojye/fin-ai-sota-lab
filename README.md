@@ -938,9 +938,11 @@ the same references and should be corrected with it.
 
 ## License and disclaimer
 
-MIT for this repository's own code ([`LICENSE`](LICENSE), © 2026 WOOJYE). Each
-model module keeps its upstream license, and the weights keep theirs — the two
-are not always the same:
+MIT for this repository's own code ([`LICENSE`](LICENSE), © 2026 WOOJYE). That
+file ends with a third-party notices appendix, so GitHub's licence detector
+labels the repository *Other* — the code is MIT, and the appendix only restates
+the upstream terms below. Each model module keeps its upstream license, and the
+weights keep theirs — the two are not always the same:
 
 | Upstream | Code | Weights | Practical note |
 |----------|------|---------|----------------|

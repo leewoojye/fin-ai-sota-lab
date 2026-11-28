@@ -198,8 +198,10 @@ def main(argv=None) -> int:
         ],
     }
     json_path.write_text(json.dumps(payload, indent=2, default=float), encoding="utf-8")
-    print(f"\nreport    : {csv_path.relative_to(REPO_ROOT)}")
-    print(f"            {json_path.relative_to(REPO_ROOT)}")
+    shown_csv = csv_path.relative_to(REPO_ROOT) if csv_path.is_relative_to(REPO_ROOT) else csv_path
+    shown_json = json_path.relative_to(REPO_ROOT) if json_path.is_relative_to(REPO_ROOT) else json_path
+    print(f"\nreport    : {shown_csv}")
+    print(f"            {shown_json}")
 
     print(
         "\nCaveats\n"

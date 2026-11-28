@@ -1,0 +1,49 @@
+# --- Python -------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+.venv/
+venv/
+env/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# --- Data (never commit price dumps or credentials) ----------------------
+data/
+*.csv
+*.parquet
+*.pkl
+*.h5
+*.feather
+!examples/**/*.csv
+!tests/fixtures/*.csv
+reports/
+*.log
+
+# --- Model artefacts -----------------------------------------------------
+checkpoints/
+models/
+*.pt
+*.pth
+*.pth.tar
+*.ckpt
+*.safetensors
+!**/master_torch.py
+
+# --- Secrets / machine files --------------------------------------------
+.env
+.env.*
+secrets.yaml
+*.pem
+*.key
+.DS_Store
+.idea/
+.vscode/

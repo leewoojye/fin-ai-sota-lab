@@ -231,7 +231,7 @@ problem.
 | **Sharpe** | `mean(net return) / std(net return) × √252` | after costs, dollar-neutral, gross exposure = 1 |
 | **MDD** | `min(equity / running_max - 1)` | reported as a negative number |
 | **Hit rate** | share of rows where `sign(score) == sign(realised)` | direction, ignoring magnitude |
-| **Turnover** | `0.5 · Σ|w_t − w_{t−1}|` per date | one-way; costs = `turnover × bps` |
+| **Turnover** | `0.5 · Σ abs(w_t − w_{t−1})` per date | one-way; costs = `turnover × bps` |
 | **Cost-adjusted return** | gross return − `bps/10⁴ × turnover` | a single-parameter cost model, not market impact |
 
 Positions are formed from the close of `t` and held for the next `horizon`
